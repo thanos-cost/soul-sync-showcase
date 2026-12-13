@@ -1,0 +1,3 @@
+# Commit that ran cargo fmt over the whole workspace. GitHub blame skips it. Local git blame skips it
+# after `git config blame.ignoreRevsFile .git-blame-ignore-revs`.
+11245e9bb1c35a1ebba6166f94c37fd58052d15e
